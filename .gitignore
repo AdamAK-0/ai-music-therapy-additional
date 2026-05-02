@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+artifacts/
+models/
+generated/
+*.zip
+*.keras
+*.h5
+*.log
+__pycache__/
